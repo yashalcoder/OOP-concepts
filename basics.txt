@@ -1,0 +1,6 @@
+Encapsulation -> Security
+Inheritance -> Reuse
+Polymorphism -> Flexibility
+Abstraction -> Simplicity
+Constructor -> Initialization
+Overriding -> Customization
